@@ -1,0 +1,114 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\dell\Documents\LTspice\static_cmos_inverter.net
+Start Time: Thu Jul  2 00:15:26 2026
+
+.step vdd=0.8 cload=5e-15
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=5e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=5e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=0.8 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=0.8 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.840 seconds.
+
+Files loaded:
+C:\Users\dell\Documents\LTspice\static_cmos_inverter.net
+C:\Users\dell\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\LTspice_Project\models\ptm45nm.txt
+
+
+Measurement: tphl
+  step	tphl	FROM	TO
+     1	1.06601971212e-10	1.01666666667e-09	1.12326863788e-09
+     2	1.1083753211e-10	1.02083333333e-09	1.13167086544e-09
+     3	1.16521124901e-10	1.025e-09	1.1415211249e-09
+     4	2.00646237626e-10	1.01666666667e-09	1.21731290429e-09
+     5	2.13665163264e-10	1.02083333333e-09	1.2344984966e-09
+     6	2.29867434357e-10	1.025e-09	1.25486743436e-09
+     7	3.9090179858e-10	1.01666666667e-09	1.40756846525e-09
+     8	4.21000277011e-10	1.02083333333e-09	1.44183361034e-09
+     9	4.58796589967e-10	1.025e-09	1.48379658997e-09
+
+Measurement: tplh
+  step	tplh	FROM	TO
+     1	7.99868516925e-11	6.08333333394e-09	6.16332018564e-09
+     2	7.09194232167e-11	6.07916666714e-09	6.15008609036e-09
+     3	6.44023588963e-11	6.07500000044e-09	6.13940235933e-09
+     4	1.65119368722e-10	6.08333333394e-09	6.24845270266e-09
+     5	1.39532209167e-10	6.07916666706e-09	6.21869887623e-09
+     6	1.21155001487e-10	6.07500000091e-09	6.19615500239e-09
+     7	3.36780088e-10	6.08333333394e-09	6.42011342194e-09
+     8	2.76247983134e-10	6.07916666717e-09	6.3554146503e-09
+     9	2.3463224709e-10	6.07500000084e-09	6.30963224793e-09
+
+Measurement: iavg
+  step	AVG(I(V2))	FROM	TO
+     1	-4.00014839758e-07	0	5e-08
+     2	-5.01360218144e-07	0	5e-08
+     3	-6.03026985087e-07	0	5e-08
+     4	-7.99814572879e-07	0	5e-08
+     5	-1.0007135905e-06	0	5e-08
+     6	-1.20152508319e-06	0	5e-08
+     7	-1.59999590332e-06	0	5e-08
+     8	-2.00037949888e-06	0	5e-08
+     9	-2.40066437052e-06	0	5e-08
+
+Measurement: pavg
+  step	-Iavg*Vdd
+     1	3.20011871807e-07
+     2	5.01360218144e-07
+     3	7.23632382105e-07
+     4	6.39851658303e-07
+     5	1.0007135905e-06
+     6	1.44183009983e-06
+     7	1.27999672266e-06
+     8	2.00037949888e-06
+     9	2.88079724463e-06
+
+Measurement: trise
+  step	trise	FROM	TO
+     1	2.21591814113e-10	6.08401039338e-09	6.30560220749e-09
+     2	1.77536439364e-10	6.08858782165e-09	6.26612426101e-09
+     3	1.497741106e-10	6.08804473648e-09	6.23781884708e-09
+     4	4.29154776193e-10	6.10753373866e-09	6.53668851485e-09
+     5	3.44201576037e-10	6.10518826115e-09	6.44938983718e-09
+     6	2.87188042001e-10	6.10153274198e-09	6.38872078398e-09
+     7	8.57680598732e-10	6.13892001257e-09	6.9966006113e-09
+     8	6.85980453265e-10	6.1301795859e-09	6.81616003916e-09
+     9	5.71626830795e-10	6.12234328845e-09	6.69397011924e-09
+
+Measurement: tfall
+  step	tfall	FROM	TO
+     1	2.67298198768e-10	1.03509312833e-09	1.30239132709e-09
+     2	2.78740471333e-10	1.038914258e-09	1.31765472933e-09
+     3	2.89201700652e-10	1.04409383465e-09	1.3332955353e-09
+     4	5.24939369236e-10	1.05786934435e-09	1.58280871359e-09
+     5	5.47114976498e-10	1.06194015549e-09	1.60905513199e-09
+     6	5.71619434439e-10	1.06742238101e-09	1.63904181545e-09
+     7	1.04974144811e-09	1.08989247582e-09	2.13963392393e-09
+     8	1.0936975352e-09	1.09822953934e-09	2.19192707454e-09
+     9	1.14368640229e-09	1.10925187763e-09	2.25293827991e-09

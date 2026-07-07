@@ -1,0 +1,140 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\dell\Documents\LTspice\pseudo_nmos_inverter.net
+Start Time: Thu Jul  2 01:31:49 2026
+
+.step vdd=0.8 cload=5e-15
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n003 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=5e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=5e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=0.8 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=1e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=0.8 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+
+.step vdd=1.2 cload=2e-14
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.879 seconds.
+
+Files loaded:
+C:\Users\dell\Documents\LTspice\pseudo_nmos_inverter.net
+C:\Users\dell\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\LTspice_Project\models\ptm45nm.txt
+
+
+Measurement: tphl
+  step	tphl	FROM	TO
+     1	2.03992197071e-11	1.01666666667e-09	1.03706588637e-09
+     2	2.17493377136e-11	1.02083333333e-09	1.04258267105e-09
+     3	failed
+     4	2.03992197071e-11	1.01666666667e-09	1.03706588637e-09
+     5	2.17493377136e-11	1.02083333333e-09	1.04258267105e-09
+     6	failed
+     7	2.03992197071e-11	1.01666666667e-09	1.03706588637e-09
+     8	2.17493377136e-11	1.02083333333e-09	1.04258267105e-09
+     9	failed
+
+Measurement: tplh
+  step	tplh	FROM	TO
+     1	-2.11150918362e-11	6.08333333394e-09	6.06221824211e-09
+     2	-2.21864922999e-11	6.07916666745e-09	6.05698017515e-09
+     3	failed
+     4	-2.11150918362e-11	6.08333333394e-09	6.06221824211e-09
+     5	-2.21864922999e-11	6.07916666745e-09	6.05698017515e-09
+     6	failed
+     7	-2.11150918362e-11	6.08333333394e-09	6.06221824211e-09
+     8	-2.21864922999e-11	6.07916666745e-09	6.05698017515e-09
+     9	failed
+
+Measurement: iavg
+  step	AVG(I(V1))	FROM	TO
+     1	-2.8728235205e-06	0	5e-08
+     2	-4.17307426474e-06	0	5e-08
+     3	-5.45358391909e-06	0	5e-08
+     4	-2.87282352047e-06	0	5e-08
+     5	-4.1730742647e-06	0	5e-08
+     6	-5.45358391904e-06	0	5e-08
+     7	-2.87282352046e-06	0	5e-08
+     8	-4.17307426468e-06	0	5e-08
+     9	-5.45358391902e-06	0	5e-08
+
+Measurement: pavg
+  step	-Iavg*Vdd
+     1	2.2982588164e-06
+     2	4.17307426474e-06
+     3	6.54430070291e-06
+     4	2.29825881638e-06
+     5	4.1730742647e-06
+     6	6.54430070285e-06
+     7	2.29825881637e-06
+     8	4.17307426468e-06
+     9	6.54430070282e-06
+
+Measurement: vouthigh
+  step	MAX(V(out))	FROM	TO
+     1	0.800092995167	0	5e-08
+     2	1.0000910759	0	5e-08
+     3	1.20008230209	0	5e-08
+     4	0.800092995167	0	5e-08
+     5	1.0000910759	0	5e-08
+     6	1.20008230209	0	5e-08
+     7	0.800092995167	0	5e-08
+     8	1.0000910759	0	5e-08
+     9	1.20008230209	0	5e-08
+
+Measurement: voutlow
+  step	MIN(V(out))	FROM	TO
+     1	0.266666740179	0	5e-08
+     2	0.41666674614	0	5e-08
+     3	0.600000083447	0	5e-08
+     4	0.266666740179	0	5e-08
+     5	0.41666674614	0	5e-08
+     6	0.600000083447	0	5e-08
+     7	0.266666740179	0	5e-08
+     8	0.41666674614	0	5e-08
+     9	0.600000083447	0	5e-08
+
+Measurement: tpavg
+  step	(tpHL+tpLH)/2
+     1	-3.5793606458e-13
+     2	-2.18577293153e-13
+     3	failed
+     4	-3.5793606458e-13
+     5	-2.18577293153e-13
+     6	failed
+     7	-3.5793606458e-13
+     8	-2.18577293153e-13
+     9	failed
+
+Measurement: pdp
+  step	Pavg*tpavg
+     1	-8.22629716129e-19
+     2	-9.12139276913e-19
+     3	failed
+     4	-8.22629716122e-19
+     5	-9.12139276904e-19
+     6	failed
+     7	-8.22629716118e-19
+     8	-9.121392769e-19
+     9	failed
